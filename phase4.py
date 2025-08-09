@@ -309,11 +309,25 @@ class ChatbotGUI:
             messagebox.showinfo("Voice", "Voice input disabled")
 
     def update_timer(self):
-        elapsed = datetime.datetime.now() - self.stats["start_time"]
-        hours, remainder = divmod(elapsed.seconds, 3600)
-        minutes, seconds = divmod(remainder, 60)
-        self.time_label.config(text=f"Session: {hours:02d}:{minutes:02d}:{seconds:02d}")
-        self.root.after(1000, self.update_timer)
+      if isinstance(self.stats["start_time"], (int, float)):
+        # Convert timestamp to datetime if stored as time.time()
+        start_time = datetime.datetime.fromtimestamp(self.stats["start_time"])
+      else:
+        start_time = self.stats["start_time"]
+
+      elapsed = datetime.datetime.now() - start_time
+      hours, remainder = divmod(elapsed.seconds, 3600)
+      minutes, seconds = divmod(remainder, 60)
+      self.time_label.config(text=f"Session: {hours:02d}:{minutes:02d}:{seconds:02d}")
+      self.root.after(1000, self.update_timer)
+
+
+    # def update_timer(self):
+    #     elapsed = datetime.datetime.now() - self.stats["start_time"]
+    #     hours, remainder = divmod(elapsed.seconds, 3600)
+    #     minutes, seconds = divmod(remainder, 60)
+    #     self.time_label.config(text=f"Session: {hours:02d}:{minutes:02d}:{seconds:02d}")
+    #     self.root.after(1000, self.update_timer)
 
     def change_theme(self, event=None):
         self.theme = self.theme_var.get()
@@ -968,7 +982,7 @@ class ChatbotGUI:
     def take_screenshot(self):
         """Take a screenshot of the chat"""
         try:
-            import pyautogui
+            import pyautogui 
             timestamp = datetime.datetime.now().strftime("%Y%m%d_%H%M%S")
             filename = f"screenshot_{timestamp}.png"
             screenshot = pyautogui.screenshot()

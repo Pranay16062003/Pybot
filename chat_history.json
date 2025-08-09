@@ -44,6 +44,16 @@
       "type": "bot",
       "message": "\u23e9 Skipped! Correct answer was: The instance of the class",
       "timestamp": "2025-08-06T19:32:26.059385"
+    },
+    {
+      "type": "bot",
+      "message": "\ud83c\udf93 Welcome to Pybot - Python + DSA Assistant\nType 'help' to get started!",
+      "timestamp": "2025-08-09T09:32:25.488858"
+    },
+    {
+      "type": "bot",
+      "message": "\ud83c\udf93 Welcome to Pybot - Python + DSA Assistant\nType 'help' to get started!",
+      "timestamp": "2025-08-09T10:16:18.547890"
     }
   ],
   "history": [],
@@ -54,4 +64,6 @@
     "quizzes_correct": 1,
     "sessions": 0,
     "total_time": 0,
-    "start_time": 
+    "start_time": 0
+  }
+}
