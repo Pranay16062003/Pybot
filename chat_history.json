@@ -1,0 +1,57 @@
+{
+  "chat_history": [
+    {
+      "type": "bot",
+      "message": "\ud83c\udf93 Welcome to Pybot - Python + DSA Assistant\nType 'help' to get started!",
+      "timestamp": "2025-08-06T19:31:08.866608"
+    },
+    {
+      "type": "bot",
+      "message": "\ud83e\udde0 Quiz: Which data structure uses FIFO?\n(Answer or type 'skip')",
+      "timestamp": "2025-08-06T19:31:40.603752"
+    },
+    {
+      "type": "user",
+      "message": "queue",
+      "timestamp": "2025-08-06T19:31:53.440911"
+    },
+    {
+      "type": "bot",
+      "message": "\u2705 Correct! +50 XP\n\ud83c\udfc5 Total XP: 50 | Level: 1",
+      "timestamp": "2025-08-06T19:31:53.462410"
+    },
+    {
+      "type": "bot",
+      "message": "\ud83e\udde0 Quiz: What does 'self' represent in Python classes?\n(Answer or type 'skip')",
+      "timestamp": "2025-08-06T19:32:00.039828"
+    },
+    {
+      "type": "user",
+      "message": "own indication",
+      "timestamp": "2025-08-06T19:32:18.201921"
+    },
+    {
+      "type": "bot",
+      "message": "\u274c Try again or type 'skip'.",
+      "timestamp": "2025-08-06T19:32:18.206943"
+    },
+    {
+      "type": "user",
+      "message": "skip",
+      "timestamp": "2025-08-06T19:32:26.052391"
+    },
+    {
+      "type": "bot",
+      "message": "\u23e9 Skipped! Correct answer was: The instance of the class",
+      "timestamp": "2025-08-06T19:32:26.059385"
+    }
+  ],
+  "history": [],
+  "ai_context": [],
+  "stats": {
+    "messages_sent": 3,
+    "quizzes_taken": 2,
+    "quizzes_correct": 1,
+    "sessions": 0,
+    "total_time": 0,
+    "start_time": 
